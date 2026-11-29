@@ -9,7 +9,7 @@ title = "/home/sweet/home"
   isoCode = "es"
   rtl = false
   dateFormat = "2 de enero de 2006"
-  description = "Renovación de una casa en España y conversión en un hogar inteligente local, manteniendo las cosas con los pies en la tierra y con un mínimo de aprobación familiar."
+  description = "Bitácora de un dev que refacciona su casa en España y la llena de domótica."
 
  [params.author]
    name = "/home/sweet/home"

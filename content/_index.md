@@ -1,4 +1,4 @@
 ---
 title: "/home/sweet/home"
 ---
-Renovating a house in Spain and wiring it up as a local-only smart home, with a passing WAF.
+A dev's log of renovating a house in Spain and packing it with home automation.

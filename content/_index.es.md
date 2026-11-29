@@ -1,4 +1,4 @@
 ---
 title: "/home/sweet/home"
 ---
-Renovación de una casa en España y conversión en un hogar inteligente local, con una mínima aprobación familiar.
+Bitácora de un dev que refacciona su casa en España y la llena de domótica.
