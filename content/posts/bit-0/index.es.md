@@ -4,7 +4,7 @@ date: 2026-11-01
 draft: true
 categories: [planning]
 tags: [smart-home, renovation, local-only, self-hosted, build-log]
-summary: "Presentación del blog: una casa usada en Madrid que pasa de analógica a automatizada, con todo corriendo en local y sin suscripciones."
+summary: "Una casa usada en Madrid, un cableado de otra época y una tecla que nadie sabe qué luz prende. Mi plan: automatizarla en local, sin suscripciones y con la obra pensada para el futuro."
 ---
 
 Bueno, ahí vamos. Este es el primer posteo y, más que nada, es un prefacio: una forma de presentarme antes de meter mano en la casa.
@@ -16,3 +16,5 @@ Como vamos a hacer la reforma, tengo una oportunidad que no pienso desaprovechar
 Eso es, en resumen, lo que quiero contar acá: qué encontramos, qué decidimos cambiar y cómo lo voy armando, sin suscripciones y con todo corriendo en casa.
 
 Y ahora una pregunta para los que llegaron hasta acá. Si tenés alguna idea de qué le podría agregar a la casa inteligente, o qué cosa te parecería buena para automatizar, escribime a homesuitehomesh@proton.mi. No prometo hacerle caso a todo, pero las leo.
+
+---
