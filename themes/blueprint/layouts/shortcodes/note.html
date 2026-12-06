@@ -1,0 +1,2 @@
+{{- /* {{< note >}}Markdown{{< /note >}} or {{< note type="warning" >}}…{{< /note >}} */ -}}
+{{ partial "note.html" (dict "type" (.Get "type") "content" (.Inner | .Page.RenderString (dict "display" "block"))) }}

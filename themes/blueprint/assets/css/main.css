@@ -1,4 +1,4 @@
-/* Plano de obra: theme for /home/sweet/home. One file, no framework, no JS. */
+/* Blueprint: theme for /home/sweet/home. One file, no framework, no JS. */
 
 /* ---------- Fonts (self-hosted, latin subset, SIL OFL) ---------- */
 @font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/space-grotesk-latin-500-normal.woff2") format("woff2"); }
@@ -311,9 +311,9 @@ img, svg { max-width: 100%; }
   color: var(--soft);
 }
 
-/* Title block (cartela) */
-.cartela { flex: 1 1 280px; border: var(--line); font-size: 12px; letter-spacing: .06em; }
-.cartela__head {
+/* Title block */
+.title-block { flex: 1 1 280px; border: var(--line); font-size: 12px; letter-spacing: .06em; }
+.title-block__head {
   margin: 0;
   padding: 8px 12px;
   border-bottom: 1px solid rgba(230, 238, 251, .4);
@@ -323,13 +323,13 @@ img, svg { max-width: 100%; }
   letter-spacing: .12em;
   color: var(--muted);
 }
-.cartela__grid { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-.cartela__grid dt, .cartela__grid dd { margin: 0; padding: 8px 12px; border-bottom: var(--rule-soft); }
-.cartela__grid dt { color: var(--muted); }
-.cartela__grid dd { text-transform: uppercase; overflow-wrap: anywhere; }
-.cartela__grid dt:last-of-type, .cartela__grid dd:last-of-type { border-bottom: 0; }
-.cartela__grid dd.cartela__tags { text-transform: none; overflow-wrap: normal; }
-.cartela__tags a { white-space: nowrap; }
+.title-block__grid { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.title-block__grid dt, .title-block__grid dd { margin: 0; padding: 8px 12px; border-bottom: var(--rule-soft); }
+.title-block__grid dt { color: var(--muted); }
+.title-block__grid dd { text-transform: uppercase; overflow-wrap: anywhere; }
+.title-block__grid dt:last-of-type, .title-block__grid dd:last-of-type { border-bottom: 0; }
+.title-block__grid dd.title-block__tags { text-transform: none; overflow-wrap: normal; }
+.title-block__tags a { white-space: nowrap; }
 
 .post-body { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
 .post-body > .prose { flex: 999 1 560px; }
@@ -407,8 +407,8 @@ img, svg { max-width: 100%; }
   color: var(--muted);
 }
 
-/* Site notes (blockquote hook and nota shortcode) */
-.nota {
+/* Site notes (blockquote hook and note shortcode) */
+.note {
   border-left: 4px solid var(--accent);
   padding: 4px 0 4px 18px;
   font-family: var(--f-mono);
@@ -417,10 +417,10 @@ img, svg { max-width: 100%; }
   letter-spacing: .04em;
   color: var(--accent);
 }
-.nota > * { margin: 0 0 10px; }
-.nota > :last-child { margin-bottom: 0; }
-.nota a, .nota strong { color: var(--accent); }
-.nota__label { font-weight: 500; }
+.note > * { margin: 0 0 10px; }
+.note > :last-child { margin-bottom: 0; }
+.note a, .note strong { color: var(--accent); }
+.note__label { font-weight: 500; }
 
 /* Tables (render-table hook): styled as the title block */
 .table-wrap { overflow-x: auto; border: var(--line); }

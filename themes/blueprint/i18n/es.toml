@@ -1,14 +1,14 @@
-# Textos del sitio (antes en content/_index.es.md y languages.es.toml)
+# Site texts
 site_description = "Bitácora de un dev que refacciona su casa en España y la intenta llenar de domótica funcional."
 home_headline = "Una casa inteligente, cable por cable, ladrillo por ladrillo."
 home_intro = "Bitácora de un dev que refacciona su casa en España y la intenta llenar de domótica funcional."
 home_tagline = "Bitácora de una reforma y una casa inteligente"
 
-# Menú principal (config/_default/menus.toml)
+# Main menu (config/_default/menus.toml)
 nav_posts = "Bitácora"
 nav_tags = "Etiquetas"
 
-# Cabecera y navegación
+# Header and navigation
 skip_to_content = "Saltar al contenido"
 plan_number = "PLANO N.º"
 scale = "ESCALA"
@@ -17,7 +17,7 @@ menu = "Menú"
 main_nav = "Navegación principal"
 language = "Idioma"
 
-# Portada
+# Home
 project_brief = "A — MEMORIA DEL PROYECTO"
 latest_post = "DETALLE 1 · ÚLTIMO POST"
 entries_table = "B — CUADRO DE ENTRADAS"
@@ -43,14 +43,14 @@ no_prev = "Ninguna: este es el primer plano"
 no_next = "Ninguna todavía: este es el último plano"
 entry_nav = "Entradas anterior y siguiente"
 
-# Notas de obra (blockquote, alertas y shortcode nota)
+# Site notes (blockquote, alerts and the note shortcode)
 note_note = "NOTA DE OBRA"
 note_tip = "CONSEJO"
 note_important = "IMPORTANTE"
 note_warning = "ATENCIÓN"
 note_caution = "PELIGRO"
 
-# Listados
+# Lists
 index_of_drawings = "ÍNDICE DE PLANOS"
 annex = "ANEXO"
 
@@ -67,12 +67,12 @@ not_found_title = "Aquí no hay nada construido."
 not_found_text = "Esta página no figura en ningún plano. Puede que la hayan tirado en la demolición."
 not_found_back = "← Volver al índice de planos"
 
-# Pie
+# Footer
 revision = "REVISIÓN"
 work_status = "EN OBRA"
 rss = "RSS"
 
-# Fases (categorías). Las URLs usan siempre el identificador en inglés.
+# Phases (categories). URLs always use the English identifier.
 cat-planning = "Planificación"
 cat-demolition = "Demolición"
 cat-first-fix = "Primera instalación"

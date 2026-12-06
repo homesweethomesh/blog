@@ -1,9 +1,9 @@
 {{- /* Site note. Expects dict: type (note, tip, important, warning, caution) and content (rendered HTML). */ -}}
 {{- $type := .type | default "note" -}}
 {{- $label := i18n (printf "note_%s" $type) | default (i18n "note_note") -}}
-{{- $tag := printf `<strong class="nota__label">%s:</strong> ` ($label | htmlEscape) -}}
+{{- $tag := printf `<strong class="note__label">%s:</strong> ` ($label | htmlEscape) -}}
 {{- $html := strings.TrimSpace (string .content) -}}
 {{- if hasPrefix $html "<p>" }}{{ $html = replaceRE `^<p>` (printf "<p>%s" $tag) $html 1 }}{{ else }}{{ $html = printf "<p>%s</p>%s" (strings.TrimSpace $tag) $html }}{{ end -}}
-<div class="nota nota--{{ $type }}" role="note">
+<div class="note note--{{ $type }}" role="note">
 {{ $html | safeHTML }}
 </div>

@@ -1,4 +1,4 @@
-name = "Plano"
+name = "Blueprint"
 description = "Blueprint-style theme for /home/sweet/home. No JavaScript, no third-party requests."
 license = "MIT"
 min_version = "0.146.0"

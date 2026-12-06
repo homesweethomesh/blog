@@ -1,4 +1,4 @@
-# Site texts (formerly content/_index.md and languages.en.toml)
+# Site texts
 site_description = "A dev's log of renovating a house in Spain and trying to pack it with practical home automation."
 home_headline = "A smart home, one wire at a time, one brick at a time."
 home_intro = "A dev's log of renovating a house in Spain and trying to pack it with practical home automation."
@@ -43,7 +43,7 @@ no_prev = "None: this is the first drawing"
 no_next = "None yet: this is the latest drawing"
 entry_nav = "Previous and next entries"
 
-# Site notes (blockquote, alerts and the nota shortcode)
+# Site notes (blockquote, alerts and the note shortcode)
 note_note = "SITE NOTE"
 note_tip = "TIP"
 note_important = "IMPORTANT"

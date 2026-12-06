@@ -1,6 +1,6 @@
-{{- /* detalle.svg from the page bundle: dict with "svg" (inline markup) and "title" (its <title>, if any), or nil. */ -}}
+{{- /* detail.svg from the page bundle: dict with "svg" (inline markup) and "title" (its <title>, if any), or nil. */ -}}
 {{- $out := dict -}}
-{{- with .Resources.Get "detalle.svg" -}}
+{{- with .Resources.Get "detail.svg" -}}
   {{- $svg := .Content | replaceRE `(?s)<\?xml.*?\?>` "" | replaceRE `(?s)<!DOCTYPE.*?>` "" | replaceRE `(?s)<!--.*?-->` "" | strings.TrimSpace -}}
   {{- $title := "" -}}
   {{- with findRESubmatch `(?s)<title[^>]*>(.*?)</title>` $svg 1 }}{{ $title = index (index . 0) 1 | plainify | strings.TrimSpace }}{{ end -}}

@@ -13,9 +13,9 @@
       <p class="lede">{{ . }}</p>
       {{- end }}
     </div>
-    <section class="cartela" aria-labelledby="cartela-title">
-      <h2 class="cartela__head" id="cartela-title">{{ i18n "title_block" }}</h2>
-      <dl class="cartela__grid">
+    <section class="title-block" aria-labelledby="title-block-title">
+      <h2 class="title-block__head" id="title-block-title">{{ i18n "title_block" }}</h2>
+      <dl class="title-block__grid">
         <dt>{{ i18n "date" }}</dt>
         <dd><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></dd>
         {{- with .GetTerms "categories" }}
@@ -34,7 +34,7 @@
         <dd>{{ i18n "reading_minutes" .ReadingTime }}</dd>
         {{- with .GetTerms "tags" }}
         <dt>{{ i18n "tags" }}</dt>
-        <dd class="cartela__tags">{{ range $i, $t := . }}{{ if $i }} · {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.Data.Term }}</a>{{ end }}</dd>
+        <dd class="title-block__tags">{{ range $i, $t := . }}{{ if $i }} · {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.Data.Term }}</a>{{ end }}</dd>
         {{- end }}
       </dl>
     </section>

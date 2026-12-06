@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+<path d="M14 72 L180 12 L346 72" stroke-width="2"/>
+<path d="M40 62 V180 M320 62 V180"/>
+<path d="M10 180 H350" stroke-width="2"/>
+<path d="M10 184 H350" stroke-width="1" stroke-dasharray="2 4"/>
+<path d="M40 92 H320 M40 98 H320" stroke-width="1"/>
+<path d="M178 98 V180 M184 98 V180" stroke-width="1"/>
+<g>
+<path d="M100 98 V112"/><path d="M93 112 H107 L104 118 H96 Z"/><circle cx="100" cy="125" r="7"/>
+<path d="M252 98 V112"/><path d="M245 112 H259 L256 118 H248 Z"/><circle cx="252" cy="125" r="7"/>
+<path d="M140 98 V106"/><circle cx="140" cy="112" r="6"/>
+</g>
+<g>
+<rect x="56" y="130" width="12" height="18" rx="1"/><rect x="60" y="135" width="4" height="8" fill="currentColor" stroke="none"/>
+<rect x="196" y="130" width="12" height="18" rx="1"/><rect x="200" y="135" width="4" height="8" fill="currentColor" stroke="none"/>
+</g>
+<g stroke-width="1">
+<rect x="262" y="134" width="40" height="30"/><path d="M282 134 V164 M262 149 H302"/>
+<path d="M120 180 V140 H150 V180"/><circle cx="145" cy="161" r="1.5" fill="currentColor"/>
+</g>
+<g stroke="#ffd166" stroke-dasharray="4 4" stroke-width="1.2">
+<path d="M62 130 V95 H252 V112"/>
+<path d="M202 130 V108 C 202 100, 190 95, 170 95 H140 V106"/>
+<path d="M62 95 H100 V112"/>
+</g>
+<g font-family="IBM Plex Mono" font-size="14" stroke="none" fill="#ffd166">
+<text x="74" y="88">?</text><text x="210" y="122">?</text><text x="262" y="110">?</text>
+</g>
+<g stroke-width="1"><circle cx="180" cy="44" r="10"/><path d="M175 44 H185 M180 39 V49"/></g>
+</svg>

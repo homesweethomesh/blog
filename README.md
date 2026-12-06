@@ -27,7 +27,7 @@ Every post lives in `content/posts/bit-N/`, where `N` is the post number, starti
 ```
 content/posts/bit-0/index.es.md   # Spanish
 content/posts/bit-0/index.md      # English
-content/posts/bit-0/foto-123.jpg  # photos, same folder
+content/posts/bit-0/photo-123.jpg  # photos, same folder
 ```
 
 - The folder name is the URL (`/posts/bit-0/` and `/es/posts/bit-0/`), so it is a code, never the title:
@@ -46,22 +46,22 @@ hugo new content posts/bit-3/index.md   # new draft from the template (then add 
 hugo server -D                          # live preview at http://localhost:1313 (-D includes drafts)
 ```
 
-- Put the photos for a post in its folder and link them by file name: `![alt](foto-123.jpg)`.
+- Put the photos for a post in its folder and link them by file name: `![alt](photo-123.jpg)`.
 - Set `draft: false` when a post is ready, then commit and push.
 - **categories** = one renovation phase (`planning`, `demolition`, `first-fix`, `second-fix`,
   `living-with-it`), **tags** = rooms and tech, **series** = multi-part builds. Optional: `zone`.
-- Optional extras in the folder: `detalle.svg` is shown as "DETALLE 1" beside the post.
-  A `> quote` becomes a yellow "NOTA DE OBRA".
+- Optional extras in the folder: `detail.svg` is shown as "DETALLE 1" beside the post and on the home card.
+  A `> quote` (or the `note` shortcode) becomes a yellow "NOTA DE OBRA".
 
 The template's section headings (problem, what I did, what went wrong, cost, WAF verdict) are only prompts.
 Delete whatever doesn't fit a post.
 
 ## Theme and texts
 
-The theme is custom, in `themes/plano/` (no submodules). Only posts are content; every other text
+The theme is custom, in `themes/blueprint/` (no submodules). Only posts are content; every other text
 on the site (home headline and intro, menu, description, labels) is in
-`themes/plano/i18n/es.toml` and `themes/plano/i18n/en.toml`.
+`themes/blueprint/i18n/es.toml` and `themes/blueprint/i18n/en.toml`.
 
-Link previews use `themes/plano/static/og-en.png` and `og-es.png` (1200x630) for the home and for
+Link previews use `themes/blueprint/static/og-en.png` and `og-es.png` (1200x630) for the home and for
 posts without photos; a post with photos uses its first photo instead. The two PNGs have the home
 headline and tagline drawn in, so regenerate them if those texts change in the i18n files.

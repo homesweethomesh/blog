@@ -1,4 +1,4 @@
-# Only the structure lives here. Every visible text is in themes/plano/i18n/<lang>.toml.
+# Only the structure lives here. Every visible text is in themes/blueprint/i18n/<lang>.toml.
 [en]
   locale = "en"
   label = "English"

@@ -1,6 +1,6 @@
 baseURL = "https://homesweethome.sh/"
 title = "/home/sweet/home"
-theme = "plano"
+theme = "blueprint"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 
