@@ -51,9 +51,10 @@ hugo server -D                          # live preview at http://localhost:1313 
 - **categories** = one renovation phase (`planning`, `demolition`, `first-fix`, `second-fix`,
   `living-with-it`), **tags** = rooms and tech, **series** = multi-part builds. Optional: `zone`.
 - `detail.svg` is the post's main image: shown as "DETALLE 1" beside the post and on the home card.
-  The bot draws it when it commits a new post (wordless line art, in the style of `bit-0`); to
-  change it, replace the file by hand and the bot keeps yours. Photos are never the main image:
-  they only appear in the text, where the post places them.
+  The bot draws it again every time it commits the post, new or edited (wordless line art, in
+  the style of `bit-0`), so a drawing replaced by hand lasts until the next edit. Deleting a post
+  removes its whole folder: text, photos and drawing. Photos are never the main image: they only
+  appear in the text, where the post places them.
   A `> quote` (or the `note` shortcode) becomes a yellow "NOTA DE OBRA".
 
 The template's section headings (problem, what I did, what went wrong, cost, WAF verdict) are only prompts.
