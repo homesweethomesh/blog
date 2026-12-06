@@ -246,9 +246,7 @@ img, svg { max-width: 100%; }
 }
 .card__link { display: flex; flex-direction: column; gap: 4px; padding: 20px; }
 .card__figure { display: block; color: var(--text); margin-bottom: 8px; }
-.card__figure svg, .card__figure img { display: block; width: 100%; height: auto; max-height: 240px; }
-.card__figure img { object-fit: cover; }
-.card__figure img { border: 1px solid rgba(230, 238, 251, .5); }
+.card__figure svg { display: block; width: 100%; height: auto; max-height: 240px; }
 .card__title {
   font-family: var(--f-display);
   font-size: 22px;

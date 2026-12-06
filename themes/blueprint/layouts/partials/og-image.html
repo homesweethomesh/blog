@@ -1,16 +1,6 @@
 {{- /*
-  Preview image for links: the first photo of a post (re-encoded at 1200x630, no EXIF),
-  or the generic drawing of the site in the page's language. Returns dict url/width/height/alt.
+  Preview image for links: the site's drawing in the page's language (og-<lang>.png).
+  Photos are never the main image of a post, and an SVG cannot be a link preview.
+  Returns dict url/width/height/alt.
 */ -}}
-{{- $out := dict "url" (printf "og-%s.png" .Lang | absURL) "width" 1200 "height" 630 "alt" (printf "%s · %s" site.Title (i18n "home_tagline")) -}}
-{{- if and .IsPage (eq .Section "posts") -}}
-  {{- $photo := "" -}}
-  {{- range .Resources.ByType "image" -}}
-    {{- if and (not $photo) (in (slice "jpeg" "png" "webp") .MediaType.SubType) }}{{ $photo = . }}{{ end -}}
-  {{- end -}}
-  {{- with $photo -}}
-    {{- $i := (.Filter images.AutoOrient).Process "fill 1200x630 jpg q80" -}}
-    {{- $out = dict "url" $i.Permalink "width" $i.Width "height" $i.Height "alt" $.Title -}}
-  {{- end -}}
-{{- end -}}
-{{- return $out -}}
+{{- return dict "url" (printf "og-%s.png" .Lang | absURL) "width" 1200 "height" 630 "alt" (printf "%s · %s" site.Title (i18n "home_tagline")) -}}

@@ -1,16 +1,6 @@
-{{- /* Drawing for the "latest post" card: detail.svg, else the first photo of the bundle, else a generic plan. */ -}}
+{{- /* Drawing for the "latest post" card: the post's detail.svg, else a generic plan. Photos stay in the post text. */ -}}
 {{- with partial "detail.html" . -}}
   {{ .svg | safeHTML }}
 {{- else -}}
-  {{- $img := "" -}}
-  {{- range .Resources.ByType "image" -}}
-    {{- if and (not $img) (in (slice "jpeg" "png" "webp") .MediaType.SubType) }}{{ $img = . }}{{ end -}}
-  {{- end -}}
-  {{- with $img -}}
-    {{- $o := .Filter images.AutoOrient -}}
-    {{- $t := $o.Process "fill 720x300 webp q75" -}}
-    <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy" decoding="async">
-  {{- else -}}
-    <svg viewBox="0 0 360 150" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="20" y="20" width="140" height="100"/><rect x="200" y="20" width="140" height="100"/><rect x="55" y="45" width="70" height="50" stroke-dasharray="4 4"/><rect x="235" y="40" width="70" height="60"/><line x1="20" y1="135" x2="160" y2="135"/><line x1="200" y1="135" x2="340" y2="135"/><line x1="160" y1="70" x2="200" y2="70" stroke-dasharray="2 4"/></svg>
-  {{- end -}}
+  <svg viewBox="0 0 360 150" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="20" y="20" width="140" height="100"/><rect x="200" y="20" width="140" height="100"/><rect x="55" y="45" width="70" height="50" stroke-dasharray="4 4"/><rect x="235" y="40" width="70" height="60"/><line x1="20" y1="135" x2="160" y2="135"/><line x1="200" y1="135" x2="340" y2="135"/><line x1="160" y1="70" x2="200" y2="70" stroke-dasharray="2 4"/></svg>
 {{- end -}}

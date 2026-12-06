@@ -50,7 +50,10 @@ hugo server -D                          # live preview at http://localhost:1313 
 - Set `draft: false` when a post is ready, then commit and push.
 - **categories** = one renovation phase (`planning`, `demolition`, `first-fix`, `second-fix`,
   `living-with-it`), **tags** = rooms and tech, **series** = multi-part builds. Optional: `zone`.
-- Optional extras in the folder: `detail.svg` is shown as "DETALLE 1" beside the post and on the home card.
+- `detail.svg` is the post's main image: shown as "DETALLE 1" beside the post and on the home card.
+  The bot draws it when it commits a new post (wordless line art, in the style of `bit-0`); to
+  change it, replace the file by hand and the bot keeps yours. Photos are never the main image:
+  they only appear in the text, where the post places them.
   A `> quote` (or the `note` shortcode) becomes a yellow "NOTA DE OBRA".
 
 The template's section headings (problem, what I did, what went wrong, cost, WAF verdict) are only prompts.
@@ -62,6 +65,5 @@ The theme is custom, in `themes/blueprint/` (no submodules). Only posts are cont
 on the site (home headline and intro, menu, description, labels) is in
 `themes/blueprint/i18n/es.toml` and `themes/blueprint/i18n/en.toml`.
 
-Link previews use `themes/blueprint/static/og-en.png` and `og-es.png` (1200x630) for the home and for
-posts without photos; a post with photos uses its first photo instead. The two PNGs have the home
+Link previews use `themes/blueprint/static/og-en.png` and `og-es.png` (1200x630) for every page. The two PNGs have the home
 headline and tagline drawn in, so regenerate them if those texts change in the i18n files.
