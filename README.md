@@ -1,13 +1,14 @@
 # Smart Home Journal
 
 A plain Hugo blog. You write Markdown, push to GitHub, and the site publishes itself.
+Posts usually arrive from the WhatsApp bot (`homesweethome-bot`), which commits them here.
 
 ## One-time setup
 
 1. **Install Hugo** (WSL/Linux): download the latest `hugo_*_linux-amd64.deb` from
    https://github.com/gohugoio/hugo/releases and run `sudo dpkg -i hugo_*_linux-amd64.deb`.
    Skip `apt install hugo`, because Ubuntu's package is usually outdated.
-   If your theme uses Sass/SCSS, also install Dart Sass (see the theme's README).
+   The standard edition is enough: no Sass, no Node.
 2. **Create the repo**
    ```sh
    git init -b main
@@ -19,30 +20,44 @@ A plain Hugo blog. You write Markdown, push to GitHub, and the site publishes it
 3. **Turn on Pages:** in the repo, go to Settings → Pages → Source and choose **GitHub Actions**.
    From then on, every push to `main` publishes the site.
 
-## Picking a theme
+## Post folders: `bit-N`
 
-Browse https://themes.gohugo.io. Every theme there has a live demo. Once you've picked one:
+Every post lives in `content/posts/bit-N/`, where `N` is the post number, starting at `bit-0`:
 
-```sh
-git submodule add <theme-repo-url> themes/<ThemeName>
+```
+content/posts/bit-0/index.es.md   # Spanish
+content/posts/bit-0/index.md      # English
+content/posts/bit-0/foto-123.jpg  # photos, same folder
 ```
 
-Then set `theme = "<ThemeName>"` in `hugo.toml`. Themes also have their own optional settings
-(dark mode, social links and so on), which go under `[params]`. Check the theme's README for those.
+- The folder name is the URL (`/posts/bit-0/` and `/es/posts/bit-0/`), so it is a code, never the title:
+  the same in both languages, and it does not change if the title does.
+- `N` is one more than the highest number in use. Numbers are not reused once a post has been
+  approved, even if it is deleted later, so an old link never shows a different post.
+- The bot picks the number by itself (`nextSlug` in its `src/db.ts`). For a post written by hand,
+  use the next free number.
+- Never rename a post folder by hand without also updating the bot's database
+  (`drafts.slug`), or the bot will not find the post to edit, publish or delete it.
 
-To switch themes later, add the new one the same way and change that single line. Your posts stay as they are.
-
-## Writing
+## Writing by hand
 
 ```sh
-hugo new content posts/cabling-before-plaster/index.md   # new draft from the template
-hugo server -D                                            # live preview at http://localhost:1313 (-D includes drafts)
+hugo new content posts/bit-3/index.md   # new draft from the template (then add index.es.md)
+hugo server -D                          # live preview at http://localhost:1313 (-D includes drafts)
 ```
 
-- Each post is a folder. Put the photos for a post in the same folder as its `index.md`.
+- Put the photos for a post in its folder and link them by file name: `![alt](foto-123.jpg)`.
 - Set `draft: false` when a post is ready, then commit and push.
-- **categories** = renovation phase, **tags** = rooms and tech, **series** = multi-part builds.
-  The theme builds the listing pages for these automatically.
+- **categories** = one renovation phase (`planning`, `demolition`, `first-fix`, `second-fix`,
+  `living-with-it`), **tags** = rooms and tech, **series** = multi-part builds. Optional: `zone`.
+- Optional extras in the folder: `detalle.svg` is shown as "DETALLE 1" beside the post.
+  A `> quote` becomes a yellow "NOTA DE OBRA".
 
 The template's section headings (problem, what I did, what went wrong, cost, WAF verdict) are only prompts.
 Delete whatever doesn't fit a post.
+
+## Theme and texts
+
+The theme is our own, in `themes/plano/` (no submodules). Only posts are content; every other text
+on the site (home headline and intro, menu, description, labels) is in
+`themes/plano/i18n/es.toml` and `themes/plano/i18n/en.toml`.
