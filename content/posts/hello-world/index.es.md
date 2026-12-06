@@ -2,7 +2,7 @@
 title: "Hola mundo"
 date: 2026-11-21
 draft: true
-categories: [planificación]
+categories: [planning]
 tags: []
 summary: "Entrada de ejemplo. Elimina esta entrada cuando tengas lista la primera entrada real."
 ---

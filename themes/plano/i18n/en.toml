@@ -1,0 +1,83 @@
+# Site texts (formerly content/_index.md and languages.en.toml)
+site_description = "A dev's log of renovating a house in Spain and trying to pack it with practical home automation."
+home_headline = "A smart home, one wire at a time, one brick at a time."
+home_intro = "A dev's log of renovating a house in Spain and trying to pack it with practical home automation."
+
+# Main menu (config/_default/menus.toml)
+nav_posts = "Log"
+nav_tags = "Tags"
+
+# Header and navigation
+skip_to_content = "Skip to content"
+plan_number = "DRAWING NO."
+scale = "SCALE"
+back_to_index = "← BACK TO THE DRAWING INDEX"
+menu = "Menu"
+main_nav = "Main navigation"
+language = "Language"
+
+# Home
+project_brief = "A — PROJECT BRIEF"
+latest_post = "DETAIL 1 · LATEST POST"
+entries_table = "B — SCHEDULE OF ENTRIES"
+no_posts = "No entries yet."
+
+# Post
+entry = "ENTRY"
+title_block = "TITLE BLOCK"
+date = "DATE"
+phase = "PHASE"
+zone = "ZONE"
+reading = "READING"
+reading_minutes = "{{ .Count }} MIN"
+tags = "TAGS"
+series = "SERIES"
+detail = "DETAIL 1"
+draft = "DRAFT"
+figure = "FIG."
+not_to_scale = "NOT TO SCALE"
+prev_entry = "← PREVIOUS ENTRY"
+next_entry = "NEXT ENTRY →"
+no_prev = "None: this is the first drawing"
+no_next = "None yet: this is the latest drawing"
+entry_nav = "Previous and next entries"
+
+# Site notes (blockquote, alerts and the nota shortcode)
+note_note = "SITE NOTE"
+note_tip = "TIP"
+note_important = "IMPORTANT"
+note_warning = "WARNING"
+note_caution = "CAUTION"
+
+# Lists
+index_of_drawings = "DRAWING INDEX"
+annex = "ANNEX"
+
+taxonomy_tags = "Tags"
+taxonomy_categories = "Phases"
+taxonomy_series = "Series"
+term_tags = "TAG"
+term_categories = "PHASE"
+term_series = "SERIES"
+
+# 404
+not_found_label = "ERROR 404 · DRAWING NOT FOUND"
+not_found_title = "Nothing has been built here."
+not_found_text = "This page isn't on any drawing. It may have gone out with the demolition."
+not_found_back = "← Back to the drawing index"
+
+# Footer
+revision = "REVISION"
+work_status = "UNDER CONSTRUCTION"
+rss = "RSS"
+
+# Phases (categories). URLs always use the English identifier.
+cat-planning = "Planning"
+cat-demolition = "Demolition"
+cat-first-fix = "First fix"
+cat-second-fix = "Second fix"
+cat-living-with-it = "Living with it"
+
+[entries_count]
+  one = "1 ENTRY"
+  other = "{{ .Count }} ENTRIES"

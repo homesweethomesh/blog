@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{- $plural := .Data.Plural -}}
+{{- $pages := .Pages.ByDate -}}
+<section class="page-head">
+  <p class="label label--accent">{{ i18n (printf "term_%s" $plural) | default (upper $plural) }} · {{ i18n "entries_count" (len $pages) }}</p>
+  <h1 class="post-title">{{ partial "title.html" . }}</h1>
+</section>
+<section class="block">
+  {{ partial "entry-table.html" $pages }}
+</section>
+{{ end }}

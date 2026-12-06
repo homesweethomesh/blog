@@ -1,0 +1,8 @@
+{{- $page := . -}}
+<ul class="nav__list">
+{{- range site.Menus.main }}
+  {{- $active := or ($page.IsMenuCurrent "main" .) ($page.HasMenuCurrent "main" .) }}
+  <li><a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ i18n .Identifier | default .Name }}</a></li>
+{{- end }}
+</ul>
+{{ partial "lang-switch.html" $page }}

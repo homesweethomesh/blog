@@ -1,0 +1,13 @@
+{{- /* Language links: the translation of the current page if it exists, the home of that language if not. */ -}}
+{{- $page := . -}}
+<ul class="lang" aria-label="{{ i18n "language" }}">
+{{- range site.Home.AllTranslations }}
+  {{- $target := . -}}
+  {{- range $page.AllTranslations }}{{ if eq .Lang $target.Lang }}{{ $target = . }}{{ end }}{{ end }}
+  {{- if eq .Lang $page.Lang }}
+  <li><span class="lang__current" aria-current="true" title="{{ .Language.Label }}">{{ upper .Lang }}</span></li>
+  {{- else }}
+  <li><a href="{{ $target.RelPermalink }}" hreflang="{{ .Language.Locale }}" lang="{{ .Language.Locale }}" title="{{ .Language.Label }}">{{ upper .Lang }}</a></li>
+  {{- end }}
+{{- end }}
+</ul>

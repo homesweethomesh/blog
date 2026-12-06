@@ -1,0 +1,83 @@
+# Textos del sitio (antes en content/_index.es.md y languages.es.toml)
+site_description = "Bitácora de un dev que refacciona su casa en España y la intenta llenar de domótica funcional."
+home_headline = "Una casa inteligente, cable por cable, ladrillo por ladrillo."
+home_intro = "Bitácora de un dev que refacciona su casa en España y la intenta llenar de domótica funcional."
+
+# Menú principal (config/_default/menus.toml)
+nav_posts = "Bitácora"
+nav_tags = "Etiquetas"
+
+# Cabecera y navegación
+skip_to_content = "Saltar al contenido"
+plan_number = "PLANO N.º"
+scale = "ESCALA"
+back_to_index = "← VOLVER AL ÍNDICE DE PLANOS"
+menu = "Menú"
+main_nav = "Navegación principal"
+language = "Idioma"
+
+# Portada
+project_brief = "A — MEMORIA DEL PROYECTO"
+latest_post = "DETALLE 1 · ÚLTIMO POST"
+entries_table = "B — CUADRO DE ENTRADAS"
+no_posts = "Todavía no hay entradas."
+
+# Post
+entry = "ENTRADA"
+title_block = "CARTELA"
+date = "FECHA"
+phase = "FASE"
+zone = "ZONA"
+reading = "LECTURA"
+reading_minutes = "{{ .Count }} MIN"
+tags = "ETIQUETAS"
+series = "SERIE"
+detail = "DETALLE 1"
+draft = "BORRADOR"
+figure = "FIG."
+not_to_scale = "SIN ESCALA"
+prev_entry = "← ENTRADA ANTERIOR"
+next_entry = "SIGUIENTE ENTRADA →"
+no_prev = "Ninguna: este es el primer plano"
+no_next = "Ninguna todavía: este es el último plano"
+entry_nav = "Entradas anterior y siguiente"
+
+# Notas de obra (blockquote, alertas y shortcode nota)
+note_note = "NOTA DE OBRA"
+note_tip = "CONSEJO"
+note_important = "IMPORTANTE"
+note_warning = "ATENCIÓN"
+note_caution = "PELIGRO"
+
+# Listados
+index_of_drawings = "ÍNDICE DE PLANOS"
+annex = "ANEXO"
+
+taxonomy_tags = "Etiquetas"
+taxonomy_categories = "Fases"
+taxonomy_series = "Series"
+term_tags = "ETIQUETA"
+term_categories = "FASE"
+term_series = "SERIE"
+
+# 404
+not_found_label = "ERROR 404 · PLANO NO ENCONTRADO"
+not_found_title = "Aquí no hay nada construido."
+not_found_text = "Esta página no figura en ningún plano. Puede que la hayan tirado en la demolición."
+not_found_back = "← Volver al índice de planos"
+
+# Pie
+revision = "REVISIÓN"
+work_status = "EN OBRA"
+rss = "RSS"
+
+# Fases (categorías). Las URLs usan siempre el identificador en inglés.
+cat-planning = "Planificación"
+cat-demolition = "Demolición"
+cat-first-fix = "Primera instalación"
+cat-second-fix = "Segunda instalación"
+cat-living-with-it = "Vivir con ello"
+
+[entries_count]
+  one = "1 ENTRADA"
+  other = "{{ .Count }} ENTRADAS"

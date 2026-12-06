@@ -1,0 +1,21 @@
+{{ define "main" }}
+{{- $plural := .Data.Plural -}}
+<section class="page-head">
+  <p class="label label--accent">{{ i18n "index_of_drawings" }}</p>
+  <h1 class="post-title">{{ partial "title.html" . }}</h1>
+</section>
+<section class="block">
+  {{- with .Data.Terms.Alphabetical }}
+  <ol class="entries entries--terms" role="list">
+    {{- range . }}
+    <li><a class="entries__row" href="{{ .Page.RelPermalink }}">
+      <span class="entries__title">{{ if eq $plural "categories" }}{{ partial "category.html" .Term }}{{ else }}{{ .Term }}{{ end }}</span>
+      <span class="entries__cat">{{ i18n "entries_count" .Count }}</span>
+    </a></li>
+    {{- end }}
+  </ol>
+  {{- else }}
+  <p class="empty">{{ i18n "no_posts" }}</p>
+  {{- end }}
+</section>
+{{ end }}

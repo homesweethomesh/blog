@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Plano de obra: post</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+body{margin:0;background:#173a6e}
+.grid{background-color:#173a6e;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:24px 24px}
+a{color:#ffffff;text-decoration:none}a:hover{color:#ffd166}
+</style>
+</helmet>
+<div class="grid" style="min-height: 2000px; color: #e6eefb; font-family: 'IBM Plex Mono', monospace; font-size: 14px; line-height: 1.6">
+<div style="max-width: 1160px; margin: 0 auto; padding: 40px 32px 64px; display: flex; flex-direction: column; gap: 40px">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; border-bottom: 2px solid #e6eefb; padding-bottom: 14px">
+<a href="#"><div style="font-size: 12px; letter-spacing: .12em; color: #a9c1e8">← VOLVER AL ÍNDICE DE PLANOS</div><div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #ffffff">/home/sweet/home</div></a>
+<nav style="display: flex; gap: 24px; flex-wrap: wrap; font-size: 13px; letter-spacing: .08em"><a href="#">BITÁCORA</a><a href="#">SOBRE MÍ</a><a href="#">ETIQUETAS</a><a href="#" style="color: #ffd166">ES</a><a href="#">EN</a></nav>
+</header>
+<section style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="font-size: 12px; letter-spacing: .12em; color: #ffd166">ENTRADA 001 · PLANIFICACIÓN</div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.04; font-weight: 700; color: #ffffff">Cajas de 40 mm, un Shelly y un plan frustrado</h1>
+<p style="margin: 0; font-family: 'IBM Plex Sans', sans-serif; font-size: 20px; line-height: 1.5; color: #c4d6f2">Mi primer post: el primer piso abierto en canal, un plan para controlar las luces desde Home Assistant y el primer choque con la realidad.</p>
+</div>
+<div style="flex: 1 1 280px; border: 2px solid #e6eefb; font-size: 12px; letter-spacing: .06em">
+<div style="padding: 8px 12px; border-bottom: 1px solid rgba(230,238,251,.4); color: #a9c1e8">CARTELA</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr))">
+<span style="padding: 8px 12px; border-bottom: 1px solid rgba(230,238,251,.25); color: #a9c1e8">FECHA</span><span style="padding: 8px 12px; border-bottom: 1px solid rgba(230,238,251,.25)">28.11.2026</span>
+<span style="padding: 8px 12px; border-bottom: 1px solid rgba(230,238,251,.25); color: #a9c1e8">FASE</span><span style="padding: 8px 12px; border-bottom: 1px solid rgba(230,238,251,.25)">PLANNING</span>
+<span style="padding: 8px 12px; border-bottom: 1px solid rgba(230,238,251,.25); color: #a9c1e8">ZONA</span><span style="padding: 8px 12px; border-bottom: 1px solid rgba(230,238,251,.25)">PRIMER PISO</span>
+<span style="padding: 8px 12px; border-bottom: 1px solid rgba(230,238,251,.25); color: #a9c1e8">LECTURA</span><span style="padding: 8px 12px; border-bottom: 1px solid rgba(230,238,251,.25)">6 MIN</span>
+<span style="padding: 8px 12px; color: #a9c1e8">ETIQUETAS</span><span style="padding: 8px 12px">shelly · home-assistant · cajas</span>
+</div>
+</div>
+</section>
+<figure style="margin: 0; border: 2px solid #e6eefb; padding: 12px; display: flex; flex-direction: column; gap: 10px">
+<div style="height: 380px; border: 1px dashed rgba(230,238,251,.5); display: flex; align-items: center; justify-content: center; color: #a9c1e8; letter-spacing: .1em; font-size: 13px">[FOTO: EL PRIMER PISO ABIERTO EN CANAL]</div>
+<figcaption style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 12px; letter-spacing: .08em; color: #a9c1e8"><span>FIG. 1 — ESTADO INICIAL</span><span>VISTA GENERAL · SIN ESCALA</span></figcaption>
+</figure>
+<section style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<article style="flex: 999 1 560px; min-width: 0; max-width: 720px; font-family: 'IBM Plex Sans', sans-serif; font-size: 18px; line-height: 1.7; color: #e6eefb; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; color: #ffffff">El plan</h2>
+<p style="margin: 0">Con el primer piso destruido por completo, era el momento de pensar qué hacer en domótica. Lo primero, las luces: quiero controlarlas desde Home Assistant y terminar con la discusión de quién se levanta de la cama a apagar esa luz que quedó encendida en un rincón.</p>
+<p style="margin: 0">Investigué con Claude y todo apuntaba a lo mismo: pedirle al electricista fase y neutro en cada caja de empotrar, y que las cajas fueran profundas, de 60 mm. Muy lindo todo en el plan.</p>
+<div style="border-left: 4px solid #ffd166; padding: 4px 0 4px 18px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #ffd166; letter-spacing: .04em">NOTA DE OBRA: en España nadie sabe qué es una caja de empotrar profunda.</div>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; color: #ffffff">Primer problema</h2>
+<p style="margin: 0">El electricista no tenía idea de qué eran. Acá se usan las estándar de 40 mm de profundidad. Las de 60 mm directamente no existen; solo hay unas redondas naranjas que no son exactamente para esto. Plan frustrado.</p>
+<p style="margin: 0">Pedí un Shelly mini 1PM para probar en vivo, y entra muy justo detrás del interruptor. Quizás funcione. Pero entonces me fijé en las cajas de registro que hay encima de los interruptores, mucho más grandes y profundas…</p>
+</article>
+<aside style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 20px">
+<div style="border: 2px solid #e6eefb; padding: 16px">
+<div style="font-size: 12px; letter-spacing: .12em; color: #ffd166; margin-bottom: 10px">DETALLE 1 · PROFUNDIDAD</div>
+<svg role="img" aria-label="Comparación de profundidad entre una caja de 40 mm y una de 60 mm" viewBox="0 0 240 150" style="width: 100%; height: auto; display: block" fill="none" stroke="#e6eefb" stroke-width="1.5"><rect x="20" y="20" width="80" height="70"/><rect x="140" y="20" width="80" height="100" stroke-dasharray="4 4"/><rect x="35" y="40" width="50" height="40" stroke="#ffd166"/><line x1="10" y1="20" x2="10" y2="90"/><line x1="230" y1="20" x2="230" y2="120"/><text x="30" y="110" fill="#e6eefb" stroke="none" font-size="11" font-family="IBM Plex Mono">40 mm</text><text x="150" y="140" fill="#ffd166" stroke="none" font-size="11" font-family="IBM Plex Mono">60 mm (no existe)</text></svg>
+</div>
+<div style="border: 2px solid #e6eefb">
+<div style="padding: 8px 12px; border-bottom: 1px solid rgba(230,238,251,.4); font-size: 12px; letter-spacing: .12em; color: #a9c1e8">MATERIALES</div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 40px 70px; font-size: 13px">
+<span style="padding: 8px 12px">Shelly mini 1PM</span><span style="padding: 8px 0">1</span><span style="padding: 8px 12px; color: #ffd166">[€]</span>
+</div>
+</div>
+</aside>
+</section>
+<nav style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+<a href="#" style="border: 2px solid rgba(230,238,251,.4); padding: 16px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; letter-spacing: .12em; color: #a9c1e8">← ENTRADA ANTERIOR</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px">Ninguna: este es el primer plano</span></a>
+<a href="#" style="border: 2px solid #e6eefb; padding: 16px; display: flex; flex-direction: column; gap: 4px; text-align: right"><span style="font-size: 12px; letter-spacing: .12em; color: #a9c1e8">SIGUIENTE ENTRADA →</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px">[PRÓXIMO POST]</span></a>
+</nav>
+<footer style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 12px; letter-spacing: .08em; color: #a9c1e8; border-top: 1px solid rgba(230,238,251,.35); padding-top: 12px"><span>REVISIÓN 2026-12 · TODO LOCAL</span><span><a href="#">RSS</a> · <a href="#">GITHUB</a></span></footer>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2000}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

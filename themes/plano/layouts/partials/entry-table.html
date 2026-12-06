@@ -1,0 +1,15 @@
+{{- /* Rows of entries: E-00N, title, phase. Expects a page collection. */ -}}
+{{- with . }}
+<ol class="entries" role="list">
+{{- range . }}
+  {{- $cat := partial "first-category.html" . }}
+  <li><a class="entries__row" href="{{ .RelPermalink }}">
+    <span class="entries__num">E-{{ partial "entry-number.html" . }}</span>
+    <span class="entries__title">{{ .Title }}{{ if .Draft }} <span class="draft">{{ i18n "draft" }}</span>{{ end }}</span>
+    <span class="entries__cat">{{ with $cat }}{{ partial "category.html" . }}{{ end }}</span>
+  </a></li>
+{{- end }}
+</ol>
+{{- else }}
+<p class="empty">{{ i18n "no_posts" }}</p>
+{{- end }}

@@ -1,0 +1,10 @@
+{{- $posts := partial "posts.html" . -}}
+{{- $rev := now -}}
+{{- with $posts }}{{ $rev = (index .Reverse 0).Date }}{{ end -}}
+<footer class="site-footer">
+  <span>{{ i18n "revision" }} {{ $rev.Format "2006-01" }} · {{ i18n "work_status" }}</span>
+  <span class="site-footer__links">
+    {{- with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">{{ i18n "rss" }}</a>{{ end }}
+  </span>
+  <div class="site-footer__lang">{{ partial "lang-switch.html" . }}</div>
+</footer>

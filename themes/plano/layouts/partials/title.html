@@ -1,0 +1,6 @@
+{{- /* Display title of any page, translated through i18n when it is not content (sections, taxonomies, terms). */ -}}
+{{- $t := .Title -}}
+{{- range site.Menus.main }}{{ if eq .Page $ }}{{ $t = i18n .Identifier | default $t }}{{ end }}{{ end -}}
+{{- if eq .Kind "taxonomy" }}{{ $t = i18n (printf "taxonomy_%s" .Data.Plural) | default $t }}{{ end -}}
+{{- if eq .Kind "term" }}{{ $t = cond (eq .Data.Plural "categories") (partial "category.html" .Data.Term) .Data.Term }}{{ end -}}
+{{- return $t -}}

@@ -1,0 +1,10 @@
+# Only the structure lives here. Every visible text is in themes/plano/i18n/<lang>.toml.
+[en]
+  locale = "en"
+  label = "English"
+  weight = 1
+
+[es]
+  locale = "es"
+  label = "Español"
+  weight = 2

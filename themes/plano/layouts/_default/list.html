@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{- $pages := .RegularPages.ByDate -}}
+<section class="page-head">
+  <p class="label label--accent">{{ i18n "index_of_drawings" }} · {{ i18n "entries_count" (len $pages) }}</p>
+  <h1 class="post-title">{{ partial "title.html" . }}</h1>
+  {{- with .Content }}
+  <div class="brief__text">{{ . }}</div>
+  {{- end }}
+</section>
+<section class="block">
+  {{ partial "entry-table.html" $pages }}
+</section>
+{{ end }}

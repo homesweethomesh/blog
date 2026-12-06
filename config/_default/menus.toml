@@ -1,0 +1,11 @@
+# One menu for every language. The label shown is the i18n key in "identifier"
+# (themes/plano/i18n/<lang>.toml); pageRef resolves to the page in each language.
+[[main]]
+  identifier = "nav_posts"
+  pageRef = "/posts"
+  weight = 10
+
+[[main]]
+  identifier = "nav_tags"
+  pageRef = "/tags"
+  weight = 20

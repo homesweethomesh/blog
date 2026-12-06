@@ -1,0 +1,6 @@
+{{- /* First category of a page as a slug, or "". */ -}}
+{{- $c := "" -}}
+{{- with .Params.categories -}}
+  {{- if reflect.IsSlice . }}{{ with index . 0 }}{{ $c = string . }}{{ end }}{{ else }}{{ $c = string . }}{{ end -}}
+{{- end -}}
+{{- return $c -}}

@@ -1,0 +1,38 @@
+{{- /*
+  Page-bundle photos are re-encoded (EXIF removed, oriented) at up to 1600 px:
+  WebP in <picture> with a JPEG/PNG fallback. The original file is never published.
+*/ -}}
+{{- $alt := .PlainText -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $res := "" -}}
+{{- if not $u.IsAbs }}{{ $res = .Page.Resources.Get $u.Path }}{{ end -}}
+{{- $picture := "" -}}
+{{- if and $res (in (slice "jpeg" "png" "webp") $res.MediaType.SubType) -}}
+  {{- $o := $res.Filter images.AutoOrient -}}
+  {{- $fmt := cond (eq $res.MediaType.SubType "png") "png" "jpg" -}}
+  {{- $widths := slice -}}
+  {{- range slice 800 1600 }}{{ if le . $o.Width }}{{ $widths = $widths | append . }}{{ end }}{{ end -}}
+  {{- if not $widths }}{{ $widths = slice $o.Width }}{{ else if and (lt $o.Width 1600) (gt $o.Width 800) }}{{ $widths = $widths | append $o.Width }}{{ end -}}
+  {{- $webp := slice -}}{{- $fall := slice -}}{{- $main := "" -}}
+  {{- range $widths -}}
+    {{- $w := $o.Process (printf "resize %dx webp q78" .) -}}
+    {{- $f := $o.Process (printf "resize %dx %s q80" . $fmt) -}}
+    {{- $webp = $webp | append (printf "%s %dw" $w.RelPermalink $w.Width) -}}
+    {{- $fall = $fall | append (printf "%s %dw" $f.RelPermalink $f.Width) -}}
+    {{- $main = $f -}}
+  {{- end -}}
+  {{- $sizes := "(min-width: 760px) 692px, calc(100vw - 64px)" -}}
+  {{- $picture = printf `<picture><source type="image/webp" srcset="%s" sizes="%s"><img src="%s" srcset="%s" sizes="%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async"></picture>` (delimit $webp ", ") $sizes $main.RelPermalink (delimit $fall ", ") $sizes $main.Width $main.Height ($alt | htmlEscape) -}}
+{{- else -}}
+  {{- $src := .Destination -}}
+  {{- with $res }}{{ $src = .RelPermalink }}{{ end -}}
+  {{- $picture = printf `<img src="%s" alt="%s" loading="lazy" decoding="async">` $src ($alt | htmlEscape) -}}
+{{- end -}}
+{{- if .IsBlock -}}
+<figure class="fig">
+  {{ $picture | safeHTML }}
+  <figcaption><span>{{ i18n "figure" }} {{ add .Ordinal 1 }}{{ with $alt }} — {{ . }}{{ end }}</span><span>{{ with .Title }}{{ . }}{{ else }}{{ i18n "not_to_scale" }}{{ end }}</span></figcaption>
+</figure>
+{{- else -}}
+{{ $picture | safeHTML }}
+{{- end -}}

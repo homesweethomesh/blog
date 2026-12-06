@@ -1,0 +1,86 @@
+{{ define "main" }}
+{{- if eq .Section "posts" }}
+{{- $posts := partial "posts.html" . -}}
+{{- $num := partial "entry-number.html" . -}}
+{{- $cat := partial "first-category.html" . -}}
+{{- $detail := partial "detail.html" . -}}
+<article class="post">
+  <header class="post-head">
+    <div class="post-head__main">
+      <p class="label label--accent">{{ i18n "entry" }} {{ $num }}{{ with $cat }} · {{ partial "category.html" . }}{{ end }}{{ if .Draft }} · {{ i18n "draft" }}{{ end }}</p>
+      <h1 class="post-title">{{ .Title }}</h1>
+      {{- with .RawSummary }}
+      <p class="lede">{{ . }}</p>
+      {{- end }}
+    </div>
+    <section class="cartela" aria-labelledby="cartela-title">
+      <h2 class="cartela__head" id="cartela-title">{{ i18n "title_block" }}</h2>
+      <dl class="cartela__grid">
+        <dt>{{ i18n "date" }}</dt>
+        <dd><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></dd>
+        {{- with .GetTerms "categories" }}
+        <dt>{{ i18n "phase" }}</dt>
+        <dd>{{ range $i, $t := . }}{{ if $i }} · {{ end }}<a href="{{ $t.RelPermalink }}">{{ partial "category.html" $t.Data.Term }}</a>{{ end }}</dd>
+        {{- end }}
+        {{- with .Params.zone }}
+        <dt>{{ i18n "zone" }}</dt>
+        <dd>{{ . }}</dd>
+        {{- end }}
+        {{- with .GetTerms "series" }}
+        <dt>{{ i18n "series" }}</dt>
+        <dd>{{ range $i, $t := . }}{{ if $i }} · {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.Data.Term }}</a>{{ end }}</dd>
+        {{- end }}
+        <dt>{{ i18n "reading" }}</dt>
+        <dd>{{ i18n "reading_minutes" .ReadingTime }}</dd>
+        {{- with .GetTerms "tags" }}
+        <dt>{{ i18n "tags" }}</dt>
+        <dd class="cartela__tags">{{ range $i, $t := . }}{{ if $i }} · {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.Data.Term }}</a>{{ end }}</dd>
+        {{- end }}
+      </dl>
+    </section>
+  </header>
+
+  <div class="post-body{{ if $detail }} post-body--aside{{ end }}">
+    <div class="prose">
+      {{ .Content }}
+    </div>
+    {{- with $detail }}
+    <aside class="detail" aria-labelledby="detail-title">
+      <h2 class="label label--accent" id="detail-title">{{ i18n "detail" }}{{ with .title }} · {{ . }}{{ end }}</h2>
+      <div class="detail__figure">{{ .svg | safeHTML }}</div>
+    </aside>
+    {{- end }}
+  </div>
+
+  {{- $prev := "" -}}{{- $next := "" -}}
+  {{- range $i, $p := $posts -}}
+    {{- if eq $p.Path $.Path -}}
+      {{- if gt $i 0 }}{{ $prev = index $posts (sub $i 1) }}{{ end -}}
+      {{- if lt (add $i 1) (len $posts) }}{{ $next = index $posts (add $i 1) }}{{ end -}}
+    {{- end -}}
+  {{- end }}
+  <nav class="entry-nav" aria-label="{{ i18n "entry_nav" }}">
+    {{- with $prev }}
+    <a class="entry-nav__item" href="{{ .RelPermalink }}" rel="prev"><span class="label">{{ i18n "prev_entry" }}</span><span class="entry-nav__title">{{ .Title }}</span></a>
+    {{- else }}
+    <div class="entry-nav__item entry-nav__item--none"><span class="label">{{ i18n "prev_entry" }}</span><span class="entry-nav__title">{{ i18n "no_prev" }}</span></div>
+    {{- end }}
+    {{- with $next }}
+    <a class="entry-nav__item entry-nav__item--next" href="{{ .RelPermalink }}" rel="next"><span class="label">{{ i18n "next_entry" }}</span><span class="entry-nav__title">{{ .Title }}</span></a>
+    {{- else }}
+    <div class="entry-nav__item entry-nav__item--next entry-nav__item--none"><span class="label">{{ i18n "next_entry" }}</span><span class="entry-nav__title">{{ i18n "no_next" }}</span></div>
+    {{- end }}
+  </nav>
+</article>
+{{- else }}
+<article class="page">
+  <header class="page-head">
+    <p class="label label--accent">{{ i18n "annex" }}</p>
+    <h1 class="post-title">{{ .Title }}</h1>
+  </header>
+  <div class="prose">
+    {{ .Content }}
+  </div>
+</article>
+{{- end }}
+{{ end }}

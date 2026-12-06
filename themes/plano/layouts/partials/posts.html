@@ -1,0 +1,2 @@
+{{- /* All posts of the current language, oldest first. Entry numbers follow this order. */ -}}
+{{- return (where site.RegularPages "Section" "posts").ByDate -}}

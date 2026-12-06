@@ -1,0 +1,4 @@
+{{- /* Every blockquote is a site note ("NOTA DE OBRA"). GitHub alerts ([!WARNING] etc.) change the label. */ -}}
+{{- $type := "note" -}}
+{{- if eq .Type "alert" }}{{ $type = lower .AlertType }}{{ end -}}
+{{ partial "nota.html" (dict "type" $type "content" .Text) }}

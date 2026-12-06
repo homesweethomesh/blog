@@ -1,0 +1,4 @@
+{{- /* Translated name of a category slug. The slug (and the URL) never changes. */ -}}
+{{- $slug := string . -}}
+{{- $name := i18n (printf "cat-%s" ($slug | urlize)) -}}
+{{- return (cond (ne $name "") $name (humanize $slug)) -}}

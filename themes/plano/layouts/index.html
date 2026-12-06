@@ -1,0 +1,26 @@
+{{ define "main" }}
+{{- $posts := partial "posts.html" . -}}
+<section class="hero">
+  <div class="brief">
+    <p class="label label--accent">{{ i18n "project_brief" }}</p>
+    <h1 class="display">{{ i18n "home_headline" }}</h1>
+    <p class="brief__text">{{ i18n "home_intro" }}</p>
+  </div>
+  {{- with $posts }}
+  {{- $latest := index .Reverse 0 }}
+  {{- $cat := partial "first-category.html" $latest }}
+  <article class="card">
+    <h2 class="card__tag">{{ i18n "latest_post" }}</h2>
+    <a class="card__link" href="{{ $latest.RelPermalink }}">
+      <span class="card__figure" aria-hidden="true">{{ partial "card-figure.html" $latest }}</span>
+      <span class="meta"><time datetime="{{ $latest.Date.Format "2006-01-02" }}">{{ $latest.Date.Format "2006-01-02" }}</time>{{ with $cat }} · {{ partial "category.html" . }}{{ end }}</span>
+      <span class="card__title">{{ $latest.Title }}</span>
+    </a>
+  </article>
+  {{- end }}
+</section>
+<section class="block" aria-labelledby="entries-title">
+  <h2 class="label label--accent" id="entries-title">{{ i18n "entries_table" }}</h2>
+  {{ partial "entry-table.html" $posts }}
+</section>
+{{ end }}

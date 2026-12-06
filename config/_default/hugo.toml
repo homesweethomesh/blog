@@ -1,70 +1,41 @@
-# -- Site Configuration --
-# Refer to the theme docs for more details about each of these parameters.
-# https://blowfish.page/docs/getting-started/
-
-theme = "blowfish" # UNCOMMENT THIS LINE
 baseURL = "https://homesweethome.sh/"
+title = "/home/sweet/home"
+theme = "plano"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 
-pluralizeListTitles = "true" # hugo function useful for non-english languages, find out more in  https://gohugo.io/getting-started/configuration/#pluralizelisttitles
-
 enableRobotsTXT = true
-summaryLength = 0
+enableEmoji = true
 
 buildDrafts = false
 buildFuture = false
 
-enableEmoji = true
-
-# googleAnalytics = "G-XXXXXXXXX"
-
-[pagination]
-  pagerSize = 100
-
-[imaging]
-  anchor = 'Center'
-
 [taxonomies]
   tag = "tags"
   category = "categories"
-  author = "authors"
   series = "series"
 
+[outputs]
+  home = ["html", "rss"]
+  section = ["html", "rss"]
+  taxonomy = ["html"]
+  term = ["html", "rss"]
+
 [sitemap]
-  changefreq = 'daily'
-  filename = 'sitemap.xml'
+  changefreq = "daily"
+  filename = "sitemap.xml"
   priority = 0.5
 
-[outputs]
-  home = ["HTML", "RSS", "JSON"]
+[imaging]
+  anchor = "Center"
 
-[related]
-  threshold = 0
-  toLower = false
+[params]
+  # Title block in the header: "DRAWING NO. 00N · SCALE 1:50 · MADRID".
+  scale = "1:50"
+  location = "Madrid"
 
-    [[related.indices]]
-        name = "tags"
-        weight = 100
-
-    [[related.indices]]
-        name = "categories"
-        weight = 100
-
-    [[related.indices]]
-        name = "series"
-        weight = 50
-
-    [[related.indices]]
-        name = "authors"
-        weight = 20
-
-    [[related.indices]]
-        name = "date"
-        weight = 10
-
-    [[related.indices]]
-      applyFilter = false
-      name = 'fragmentrefs'
-      type = 'fragments'
-      weight = 10
+# Bundle files are published only when a template asks for them. Photos go out
+# re-encoded by the render-image hook, so the original (and its EXIF) never does.
+[cascade]
+  [cascade.build]
+    publishResources = false
