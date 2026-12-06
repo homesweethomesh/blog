@@ -1,6 +1,6 @@
-{{- /* Map of page path -> entry number (1-based, chronological). Cache per language. */ -}}
+{{- /* Map of page path -> entry number (0-based, chronological: the first post is 000). Cache per language. */ -}}
 {{- $m := dict -}}
 {{- range $i, $p := partial "posts.html" . -}}
-  {{- $m = merge $m (dict $p.Path (add $i 1)) -}}
+  {{- $m = merge $m (dict $p.Path $i) -}}
 {{- end -}}
 {{- return $m -}}

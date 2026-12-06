@@ -5,7 +5,7 @@
     {{- if $isPost }}
     <span class="brand__label">{{ i18n "back_to_index" }}</span>
     {{- else }}
-    <span class="brand__label">{{ i18n "plan_number" }} {{ printf "%03d" (len $posts) }}<span class="brand__scale"> · {{ i18n "scale" }} {{ site.Params.scale }} · {{ upper site.Params.location }}</span></span>
+    <span class="brand__label">{{ i18n "plan_number" }} {{ printf "%03d" (cond (gt (len $posts) 0) (sub (len $posts) 1) 0) }}<span class="brand__scale"> · {{ i18n "scale" }} {{ site.Params.scale }} · {{ upper site.Params.location }}</span></span>
     {{- end }}
     <span class="brand__name">{{ site.Title }}</span>
   </a>

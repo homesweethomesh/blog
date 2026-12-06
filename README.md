@@ -58,6 +58,6 @@ Delete whatever doesn't fit a post.
 
 ## Theme and texts
 
-The theme is our own, in `themes/plano/` (no submodules). Only posts are content; every other text
+The theme is custom, in `themes/plano/` (no submodules). Only posts are content; every other text
 on the site (home headline and intro, menu, description, labels) is in
 `themes/plano/i18n/es.toml` and `themes/plano/i18n/en.toml`.
