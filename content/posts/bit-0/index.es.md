@@ -1,7 +1,7 @@
 ---
 title: "Bitácora 0: una casa analógica, un plan local y ninguna tecla identificada"
 date: 2026-11-01
-draft: true
+draft: false
 categories: [planning]
 tags: [smart-home, renovation, local-only, self-hosted, build-log]
 summary: "Una casa usada en Madrid, un cableado de otra época y una tecla que nadie sabe qué luz prende. Mi plan: automatizarla en local, sin suscripciones y con la obra pensada para el futuro."

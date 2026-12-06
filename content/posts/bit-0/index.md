@@ -1,7 +1,7 @@
 ---
 title: "Build log 0: an analogue house, a local plan and no identified switch"
 date: 2026-11-01
-draft: true
+draft: false
 categories: [planning]
 tags: [smart-home, renovation, local-only, self-hosted, build-log]
 summary: "A used home in Madrid, wiring from another era and a switch nobody knows which light it turns on. My plan: automate it locally, without subscriptions and with the renovation planned for the future."
