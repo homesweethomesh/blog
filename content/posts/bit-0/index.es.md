@@ -11,4 +11,6 @@ Bueno, ahí vamos. Este es el primer posteo y, más que nada, es un prefacio: un
 
 Compramos una casa en Madrid. Es usada, obvio, así que tiene sus años, sus cables de otra época y una lógica propia que todavía no terminamos de entender. Hoy no sabemos qué tecla prende qué luz. Es un punto de partida bastante humilde, pero por eso mismo es interesante.
 
-Como vamos a hacer la reforma, tengo una oportunidad que no pienso desaprovechar. Durante la obra, la idea es pedirles a los obreros que hagan o deshagan cosas pensando en el plan a futuro, en cómo voy a automatizar la casa. Es mucho más fácil dejar
+Como vamos a hacer la reforma, tengo una oportunidad que no pienso desaprovechar. Durante la obra, la idea es pedirles a los obreros que hagan o deshagan cosas pensando en el plan a futuro, en cómo voy a automatizar la casa. Es mucho más fácil dejar los cables y las cajas listos ahora que tener ideas y no poder ejecutarlas después, o peor aún, tener que romper una casa recién renovada.
+
+Eso es, en resumen, lo que quiero contar acá: qué encontramos, qué decidimos cambiar y cómo lo voy armando, sin suscripciones y con todo corriendo en casa.
