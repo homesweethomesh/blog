@@ -14,3 +14,5 @@ Compramos una casa en Madrid. Es usada, obvio, así que tiene sus años, sus cab
 Como vamos a hacer la reforma, tengo una oportunidad que no pienso desaprovechar. Durante la obra, la idea es pedirles a los obreros que hagan o deshagan cosas pensando en el plan a futuro, en cómo voy a automatizar la casa. Es mucho más fácil dejar los cables y las cajas listos ahora que tener ideas y no poder ejecutarlas después, o peor aún, tener que romper una casa recién renovada.
 
 Eso es, en resumen, lo que quiero contar acá: qué encontramos, qué decidimos cambiar y cómo lo voy armando, sin suscripciones y con todo corriendo en casa.
+
+Y ahora una pregunta para los que llegaron hasta acá. Si tenés alguna idea de qué le podría agregar a la casa inteligente, o qué cosa te parecería buena para automatizar, escribime a homesuitehomesh@proton.mi. No prometo hacerle caso a todo, pero las leo.
