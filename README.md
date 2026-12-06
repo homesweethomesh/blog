@@ -61,3 +61,7 @@ Delete whatever doesn't fit a post.
 The theme is custom, in `themes/plano/` (no submodules). Only posts are content; every other text
 on the site (home headline and intro, menu, description, labels) is in
 `themes/plano/i18n/es.toml` and `themes/plano/i18n/en.toml`.
+
+Link previews use `themes/plano/static/og-en.png` and `og-es.png` (1200x630) for the home and for
+posts without photos; a post with photos uses its first photo instead. The two PNGs have the home
+headline and tagline drawn in, so regenerate them if those texts change in the i18n files.

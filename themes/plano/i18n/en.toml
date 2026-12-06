@@ -2,6 +2,7 @@
 site_description = "A dev's log of renovating a house in Spain and trying to pack it with practical home automation."
 home_headline = "A smart home, one wire at a time, one brick at a time."
 home_intro = "A dev's log of renovating a house in Spain and trying to pack it with practical home automation."
+home_tagline = "A renovation and smart home build log"
 
 # Main menu (config/_default/menus.toml)
 nav_posts = "Log"

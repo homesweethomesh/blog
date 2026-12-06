@@ -2,6 +2,7 @@
 site_description = "Bitácora de un dev que refacciona su casa en España y la intenta llenar de domótica funcional."
 home_headline = "Una casa inteligente, cable por cable, ladrillo por ladrillo."
 home_intro = "Bitácora de un dev que refacciona su casa en España y la intenta llenar de domótica funcional."
+home_tagline = "Bitácora de una reforma y una casa inteligente"
 
 # Menú principal (config/_default/menus.toml)
 nav_posts = "Bitácora"

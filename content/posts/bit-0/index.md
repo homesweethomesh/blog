@@ -15,4 +15,4 @@ Since we're going to do the renovation, I have an opportunity I don't intend to 
 
 That, in short, is what I want to write about here: what we found, what we decided to change and how I'm putting it together, without subscriptions and with everything running at home.
 
-And now a question for those who made it this far. If you have any idea of what I could add to the smart home, or something you think would be good to automate, write to me at homesuitehomesh@proton.mi. I'm not promising to act on everything, but I read them all.
+And now a question for those who made it this far. If you have any idea of what I could add to the smart home, or something you think would be good to automate, write to me at homesweethomesh@proton.me. I'm not promising to act on everything, but I read them all.

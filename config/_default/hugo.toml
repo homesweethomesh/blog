@@ -5,6 +5,9 @@ defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 
 enableRobotsTXT = true
+# Last-modified dates (sitemap, article:modified_time) come from the git history;
+# the workflow already checks out with fetch-depth: 0.
+enableGitInfo = true
 enableEmoji = true
 
 buildDrafts = false

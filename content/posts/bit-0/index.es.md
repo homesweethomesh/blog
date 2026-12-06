@@ -15,6 +15,4 @@ Como vamos a hacer la reforma, tengo una oportunidad que no pienso desaprovechar
 
 Eso es, en resumen, lo que quiero contar acá: qué encontramos, qué decidimos cambiar y cómo lo voy armando, sin suscripciones y con todo corriendo en casa.
 
-Y ahora una pregunta para los que llegaron hasta acá. Si tenés alguna idea de qué le podría agregar a la casa inteligente, o qué cosa te parecería buena para automatizar, escribime a homesuitehomesh@proton.mi. No prometo hacerle caso a todo, pero las leo.
-
----
+Y ahora una pregunta para los que llegaron hasta acá. Si tenés alguna idea de qué le podría agregar a la casa inteligente, o qué cosa te parecería buena para automatizar, escribime a homesweethomesh@proton.me. No prometo hacerle caso a todo, pero las leo.
